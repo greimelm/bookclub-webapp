@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="bookclub-webapp.client/bookclub-webapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="bookclub-webapp.Server/bookclub-webapp.Server.csproj" />
+</Solution>

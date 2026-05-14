@@ -1,0 +1,6 @@
+@bookclub_webapp.Server_HostAddress = http://localhost:5022
+
+GET {{bookclub_webapp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
